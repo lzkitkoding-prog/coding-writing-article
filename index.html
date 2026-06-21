@@ -1,0 +1,1050 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Learning to Write, Code, and Think in Systems</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- your custom stylesheet goes here, after bootstrap so it can override -->
+    <link href="styles/styles.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- ============================
+       SKIP-TO-SECTION NAV
+       Sticky top, scrolls to each accordion item.
+       Bootstrap's scrollspy could drive the "active" highlight if wired to a scrollable container --
+       since everything's collapsed by default it's mostly just click-to-jump for now.
+  ============================= -->
+    <nav
+      class="navbar navbar-expand-lg sticky-top navbar-light bg-light border-bottom"
+      id="section-nav"
+    >
+      <div class="container">
+        <a class="navbar-brand" href="#top"><!-- short title / wordmark --></a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navLinks"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navLinks">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#sec-intro">Introduction</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#sec-writing">Writing</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#sec-coding">Coding</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#sec-computing">Computing</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#sec-reader">Reader/User</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#sec-revision">Revision/Debugging</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#sec-creativity">Creativity</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#sec-closing">Closing</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <a id="top"></a>
+
+    <!-- ============================
+       PAGE HEADER / HERO
+  ============================= -->
+    <header class="container py-5 text-center" id="page-header">
+      <h1 class="display-4">Learning to Write, Code, and Think in Systems</h1>
+      <p class="lead text-muted">
+        Exploring the intersections of writing, coding, and systems thinking
+      </p>
+      <p class="text-muted"><em>Written by Zoe Proudfoot</em></p>
+    </header>
+
+    <main class="container pb-5">
+      <div class="accordion" id="reflectionAccordion">
+        <!-- SECTION: Introduction -->
+        <div class="accordion-item" id="sec-intro">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapse-intro"
+            >
+              Indtroduction: Starting Two Journeys at Once
+            </button>
+          </h2>
+          <div
+            id="collapse-intro"
+            class="accordion-collapse collapse show"
+            data-bs-parent="#reflectionAccordion"
+          >
+            <div class="accordion-body">
+              <p class="main-text">
+                I did not begin writing and learning to code because I already
+                had a clear path for how the two would connect. At first they
+                felt like separate parts of my life. Writing was something I had
+                always wanted to do, while coding was something I stepped into
+                through curiosity, timing, and the need to find a direction that
+                did not lead me straight back into the kiwifruit orchards.
+              </p>
+              <p class="main-text">
+                In 2023, I had set myself a New Year's goal to try and write a
+                book. At the time, I had been working in the kiwifruit orchards,
+                but my mental health had started to decline and I eventually
+                left. That gave me a lot of downtime, and much of it was spent
+                reading. I remember one month in particular, May, where I read
+                eleven books, the most I had ever read in a single month. The
+                more I read, the more I wanted to write. With a small Chromebook
+                and Google Docs, I started trying to turn that want into
+                something real.
+              </p>
+              <p class="main-text">
+                My first attempt was a mafia romance set in Dublin, though I
+                quickly realised that wanting to write a book and knowing how to
+                structure one were not the same thing. That story never became
+                what I wanted it to be. My first serious book was still a
+                romance, and still connected to the mafia genre, but it was set
+                in Boston and planned from beginning to end. Since then,
+                planning has become a major part of how I write. Every book I
+                work on now has some kind of story bible, with characters,
+                dynamics, side characters, plot details, and chapter-by-chapter
+                outlines.
+              </p>
+              <p class="main-text">
+                Coding entered my life in a different way. I was on the Job
+                Seeker's benefit when I received an email about an upcoming
+                software development course. I had done a short web development
+                workshop in high school and remembered enjoying it, so I
+                applied. It was not a dramatic moment, but it mattered. Part of
+                me was curious, and part of me knew I needed something
+                different. At first, the HTML and CSS felt enjoyable, especially
+                because I had already had an interest in design. JavaScript was
+                more challenging and took me longer to understand, but over
+                time, especially once I began studying web development as part
+                of my degree, it started to feel more natural.
+              </p>
+              <p class="main-text">
+                For a while, writing and coding still felt separate. Writing was
+                something I did at the end of the day, between study sessions,
+                or during small moments of downtime. Coding began to classes,
+                assignments, and technical exercises. It was only later,
+                especially during my computing degree, that I started to
+                recognise the overlap between them. Both writing and coding
+                depend on structure. Both require clear communication. Both
+                involve breaking something large and complicated into smaller
+                pieces that can be understood, tested, revised, and improved.
+              </p>
+              <p class="main-text">
+                This reflection explores how writing, coding, and computing have
+                shaped the way I think. Writing taught me to build stories with
+                structure and purpose. Coding taught me to approach problems
+                logically and keep working when something did not function the
+                first time. My wider computing study has expanded that even
+                further, showing me that technology is not only about code, but
+                also users, documentation, systems, design, and the people who
+                need to understand what has been created.
+              </p>
+              <p class="main-text">
+                Together, writing and computing have helped see myself
+                differently. I am not only a writer or only a student. I am
+                learning to become a problem-solver, a creator, and hopefully,
+                one day, a professional who can work across both creative and
+                technical spaces.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION: Writing Taught Me Structure -->
+        <div class="accordion-item" id="sec-writing">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapse-writing"
+            >
+              Writing Taught Me Structure
+            </button>
+          </h2>
+          <div
+            id="collapse-writing"
+            class="accordion-collapse collapse"
+            data-bs-parent="#reflectionAccordion"
+          >
+            <div class="accordion-body">
+              <p class="main-text">
+                When I first started trying to write a book, I did not really
+                understand structure beyond the basics that most readers
+                recognise. I knew books had chapters, scenes, characters, and
+                plots, but I was mostly working from instinct and hoping the
+                story would somehow hold itself together. At that stage, I was
+                writing by feeling rather than planning. I knew what kind of
+                story I wanted to tell, but I did not yet understand how much
+                structure was needed underneath the surface to make that story
+                work.
+              </p>
+              <p class="main-text">
+                That became clear during the early stages of my first serious
+                book. My first attempt at writing a mafia romance, the Dublin
+                one, did not work out. Later, when I began working on the
+                Boston-set mafia romance, I was more determined to actually
+                finish the story. During one of the early drafts, I shared it
+                with someone who pointed out that the story did not have enough
+                structure and that the plot was not really doing what it needed
+                to do. That feedback made me realise that wanting a story to
+                work was not enough. I needed to plan it properly.
+              </p>
+              <p class="main-text">
+                From that point, outlining became an important part of my
+                process. Now, before I write a book, I build a detailed plan
+                around it. I usually start with the main characters, because
+                they are the centre of the story. Then I work through the side
+                characters, including friends, antagonists, and anyone else who
+                affects the main characters' journey. After that, I look at the
+                dynamics between characters, the main relationship arc, any
+                important themes or relationship details, the wider plot, and
+                finally the chapter-by-chapter outline. This planning process
+                gives the story a stronger foundation before I start drafting.
+              </p>
+              <p class="main-text">
+                Writing has also taught me that chapters do not have to be a
+                fixed length to be effective. What matters more is whether each
+                chapter follows the story and characters in a way that feels
+                natural. In my first drafts, my chapters are much longer because
+                I am focussed on getting the story down. Later, during the final
+                drafts, I often split them into shorter and more digestible
+                sections for the reader. This has helped me think about chapter
+                structure not just from my perspective as a writer, but from the
+                experience of the person reading it.
+              </p>
+              <p class="main-text">
+                Scenes have also become more purposeful as well. When I started,
+                I often thought in terms of what I wanted to happen next. Now, I
+                think more carefully about why a scene exists. A scene needs to
+                have a purpose, whether that is developing a character, creating
+                tension, shifting a relationship, revealing information, or
+                moving the plot forward. This has made me more aware that scenes
+                cannot simply exist because I like them. They need to contribute
+                to the larger journey of the story.
+              </p>
+              <p class="main-text">
+                Pacing is another part of the structure that writing has helped
+                me understand. Before I learned to plot properly, I often wanted
+                to rush towards the most exciting or most emotional parts of the
+                story. However, I have learned that those moments are more
+                effective when they are built up to. The 'juicy' parts of a
+                story need context, tension, and emotional weight behind them.
+                Slowing down can be just as important as moving quickly, because
+                it gives the reader time to understand the characters and care
+                about what is happening.
+              </p>
+              <p class="main-text">
+                Writing has also taught me to think more clearly about cause and
+                effect. In early writing, it can be easy to make things happen
+                simply because the story needs them to happen. Now, I try to
+                question whether a character's actions make sense based on what
+                has already happened. Sometimes people are random, because real
+                people can be random, but in a story, there still needs to be
+                enough motivation or context for the reader to believe it. I
+                have learned to ask whether a character needs to make a certain
+                choice, or whether something else in the story needs to happen
+                first to make that choice feel earned.
+              </p>
+              <p class="main-text">
+                Revision plays a major role in this process. I revise as I go,
+                especially in later drafts, but my first drafts are allowed to
+                be messier. They are usually written in past tense, and at that
+                stage, I give myself more room for mistakes, typos, and rough
+                sections. My final drafts are written in present tense, which
+                forces me to pay closer attention to the language and structure.
+                Changing tense makes me more purposeful, and by that stage, I
+                also know the characters better. Their voices become stronger
+                because I have spent more time with them and understand them
+                more clearly.
+              </p>
+              <p class="main-text">
+                Being a writer has also made me more aware of the reader. Before
+                I am a writer, I was a reader, and one of the most useful pieces
+                of writing advice I have received is to read as much as I write.
+                Because of that, I try to look at my own work from a reader's
+                perspective. I often save a work in progress as a file type that
+                can read on the Kindle app on my phone, so I can experience it
+                more like a book rather than a document I am editing. This helps
+                me notice whether the story flows, chapters are easy to follow,
+                and that the emotional journey makes sense.
+              </p>
+              <p class="main-text">
+                Overall, writing has taught me that structure is not about
+                restricting creativity. It is what allows creativity to become
+                clear enough for someone else to follow. Outlining helps rein in
+                the chaos of ideas so they can become a story that reads like a
+                story. Through chapters, scenes, pacing, cause and effect, and
+                revision, I have learned that structure gives the reader a path
+                through the world I have created.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION: Coding Taught Me Logic -->
+        <div class="accordion-item" id="sec-coding">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapse-coding"
+            >
+              Coding Taught Me Logic
+            </button>
+          </h2>
+          <div
+            id="collapse-coding"
+            class="accordion-collapse collapse"
+            data-bs-parent="#reflectionAccordion"
+          >
+            <div class="accordion-body">
+              <p class="main-text">
+                Coding taught me a different kind of structure from writing.
+                While writing helped me think about chapters, scenes, pacing,
+                and the reader’s journey, coding taught me how to break problems
+                down into smaller, more manageable parts. It showed me that
+                logic is not always about knowing the answer straight away.
+                Sometimes, it is about slowing down, testing one piece at a
+                time, and learning how to find the problem when something does
+                not work.
+              </p>
+              <p class="main-text">
+                When I first started coding, I was mostly working on basic HTML,
+                CSS, and JavaScript tasks through Dev Academy. One of my early
+                HTML and CSS projects was a blog page, and looking back on it
+                now, I can see how messy the design and structure were. At the
+                time, though, it was part of learning what the languages could
+                do and how a webpage could be built. HTML made sense to me
+                fairly quickly because of its structure. CSS also appealed to me
+                because I had an interest in design and could see the visual
+                results of what I was doing. JavaScript, however, was more
+                challenging. Compared to HTML and CSS, it felt more technical
+                and took longer to understand.
+              </p>
+              <p class="main-text">
+                One of the biggest lessons coding taught me was to work on one
+                small section at a time. If I tried to focus on the whole
+                project at once, it became harder to find problems when
+                something went wrong. A large amount of code can become
+                difficult to debug if it has not been tested as it is built. By
+                working on smaller sections, I could make sure one part worked
+                before moving onto the next. This made coding feel less
+                overwhelming and helped me approach problems more logically.
+              </p>
+              <p class="main-text">
+                Testing became an important part of that process. I learned to
+                check my work as I went, use console logs, and try to understand
+                what the code was actually doing rather than just hoping it
+                would work. I also learned that sometimes breaking code on
+                purpose can be useful, because it shows what each part does and
+                how to fix it when something goes wrong. This helped me see
+                errors not only as problems, but as information. An error
+                message or broken layout could point me towards what needed
+                attention.
+              </p>
+              <p class="main-text">
+                Debugging has taught me persistence and patience. It has also
+                taught me a certain amount of rage management. Errors are still
+                annoying, but they feel more manageable now than they did when I
+                first started. Instead of seeing them as proof I cannot do
+                something, I am more likely to treat them as part of the
+                process. Often, the issue is something small, such as a typo, a
+                missing symbol, or something placed in the wrong part of the
+                code. I have also learned the value of getting a second pair of
+                eyes on a problem, because someone else can sometimes spot the
+                simple mistake I have been staring at for too long.
+              </p>
+              <p class="main-text">
+                Coding has also helped build my confidence through repetition.
+                Practice, assignments, feedback, getting things wrong, and
+                eventually fixing them have all contributed to that. In my first
+                year of my degree, one of my web development assignments was to
+                build my own website. I chose to do an author website for
+                myself, which connected my writing and web development
+                interests. The feedback that stood out to me was that my tutor
+                could see my passion for both writing and web development. That
+                stood out to me because it showed that my creative and technical
+                interests did not have to be separate.
+              </p>
+              <p class="main-text">
+                Outside of class, I have also worked on personal projects that
+                helped me notice my coding logic improving. One project I
+                enjoyed was a one-page React layout inspired by AI chatbot
+                interfaces. The project did not become fully functional because
+                it would have required access to a paid API, but I was able to
+                build the structure and design. It looked good, and even though
+                it did not become a finished project, it remains one of my
+                favourite things I have worked on. It showed me that I could
+                take an idea, break it into smaller parts and build the
+                foundation of something that felt real.
+              </p>
+              <p class="main-text">
+                Overall, coding has taught me that mistakes are a part of
+                learning. A broken piece of code is not the end of the process.
+                It is a signal that something needs to be tested, changed, or
+                understood more clearly. Through coding, I have learned to slow
+                down, work through problems step by step, fix what does not
+                work, and move forward with more confidence each time.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION: Computing Broadened the Picture -->
+        <div class="accordion-item" id="sec-computing">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapse-computing"
+            >
+              Computing Broadened the Picture
+            </button>
+          </h2>
+          <div
+            id="collapse-computing"
+            class="accordion-collapse collapse"
+            data-bs-parent="#reflectionAccordion"
+          >
+            <div class="accordion-body">
+              <p class="main-text">
+                When I first started studying software development and
+                computing, I already knew that computing was bigger than just
+                coding. However, I did not fully understand how broad it was
+                until I began my degree. At first, coding felt like the most
+                obvious part of computing because it was the part I could see
+                directly: writing HTML, styling with CSS, using JavaScript, and
+                building webpages. As my studies continued, I began to realise
+                that coding was only one part of a much larger system.
+              </p>
+              <p class="main-text">
+                The first semester of my first year helped make that clear.
+                Papers such as Data Concepts, UX/UI Concepts, Agile Projects,
+                and IT and Information Systems helped introduce me to computing
+                from a wider perspective. A lot of that semester was
+                theoretical, especially Agile Projects, but it helped me
+                understand that technology is not just about building something.
+                It is also about planning, designing, communicating,
+                documenting, and understanding how each part of a project fits
+                together.
+              </p>
+              <p class="main-text">
+                Web development broadened my view of computing because it
+                connected technical skills with design and user experience.
+                Through UX/UI concepts, I learned more about what good design
+                looks like, as well as the do's and don't's of creating
+                something for other people to use. This made me think more
+                carefully about the final user. A website is not only a
+                collection of code and visual elements. It needs to be
+                understandable, usable, and designed with the other side in
+                mind. Agile Projects also helped me think about the process from
+                the first idea to the final project, rather than only focusing
+                on the finished result.
+              </p>
+              <p class="main-text">
+                Databases taught me about organisation and relationships between
+                information. They showed me how one piece of data connects to
+                another, and how important structure is when information needs
+                to be stored, found, and used properly. In a way, databases felt
+                like the nervous system of computing, and maybe life in general.
+                They made me realise that I enjoy organising data more than I
+                expected. There is something satisfying about seeing how
+                information fits together and how a system can be built around
+                those connections.
+              </p>
+              <p class="main-text">
+                Networking gave me another view of computing by showing how
+                systems connect within organisations. It helped me understand
+                that computers do not exist in isolation. They communicate with
+                each other, rely on shared systems, and form part of larger
+                environments. Learning about networking gave me a better idea of
+                how technology supports organisations behind the scenes, where
+                different devices, servers, and systems all need to work
+                together.
+              </p>
+              <p class="main-text">
+                Digital forensics also changed the way I viewed computing. It
+                showed me that all data can tell a story, even when someone
+                thinks it has been removed. One of the biggest lessons I took
+                from digital forensics is that deleting something does not
+                always mean it is truly gone. If someone needs to find a piece
+                of digital information, there may be ways to recover or trace
+                it. This made computing feel investigative as well as technical,
+                because it involved careful processes, evidence, and attention
+                to detail.
+              </p>
+              <p class="main-text">
+                Documentation has been one of the most surprising parts of my
+                study. Before studying computing in more depth, it was easy to
+                think of a project as something that could be completed and
+                handed in. However, I have learned that documentation is a major
+                part of technical work. This became clear in my Electronics and
+                IoT class. Documentation was more than just extra admin. It was
+                necessary communication, proof of process, and almost a manual
+                explaining how something was done, why it was done, and how the
+                project developed from start to finish
+              </p>
+              <p class="main-text">
+                Because of this, I have started to think more in terms of
+                systems. Different classes and topics connect with each other.
+                Web development connects to design and users. Databases connect
+                to organisation and structure. Networking connects to
+                communication between systems. Digital forensics connects to
+                evidence and investigation. Documentation connects everything
+                together by explaining the processes clearly. Computing has
+                become less about learning individual skills and more about
+                understanding how those skills work together as a larger whole.
+              </p>
+              <p class="main-text">
+                Some parts of this have surprised me. I did not expect to do as
+                much documentation as I have, and I also did not expect to enjoy
+                some of the more technical areas, such as Electronics and IoT,
+                as much as I did. Working with Raspberry Pi projects and
+                technical components showed me that I was capable of learning
+                things that once would have seemed intimidating. I have also
+                surprised myself by moving from a kiwifruit orchard job that
+                felt like it was going nowhere into a full degree that is
+                helping me build a different future.
+              </p>
+              <p class="main-text">
+                At this stage, web development is where I feel most confident.
+                It is one of the reasons I wanted to continue studying after Dev
+                Academy, because the course had not felt long enough for me to
+                fully grasp the concepts. Through my degree, I have had more
+                time to build that understanding. I have also grown more
+                confident with Python, especially after receiving 100% on my
+                first programming assignment. That result helped me see that I
+                was capable of succeeding in technical areas, even when they
+                felt challenging.
+              </p>
+              <p class="main-text">
+                There are still areas that feel intimidating, especially Python
+                and JavaScript, because they are both technical languages.
+                However, they both interest me, and I feel more confident now in
+                my ability to keep learning them. My wider study has helped me
+                see computing as a possible pathway away from work that felt
+                physically demanding and limited. I would like to move towards
+                something in web development, but I can also see how computing
+                could connect with writing, documentation, design, and
+                communication.
+              </p>
+              <p class="main-text">
+                This section also connects back to writing in ways I did not
+                expect. Databases remind me of story bibles because both are
+                about organising information and understanding how different
+                parts connect. Documentation also reminds me of writing, because
+                it is about making a process understandable for someone else.
+                Overall, computing has broadened my view by showing me that
+                technical work is not only about code. It is about systems,
+                people, information, communication, and understanding how
+                everything fits together.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION: The Reader, the User, and the Person on the Other Side -->
+        <div class="accordion-item" id="sec-reader">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapse-reader"
+            >
+              The Reader, the User, and the Person on the Other Side
+            </button>
+          </h2>
+          <div
+            id="collapse-reader"
+            class="accordion-collapse collapse"
+            data-bs-parent="#reflectionAccordion"
+          >
+            <div class="accordion-body">
+              <p class="main-text">
+                One of the strongest connections between writing and computing
+                is audience awareness. In both areas, the work does not end with
+                what I create. It also depends on how another person experiences
+                it. Writers think about readers. Web developers think about
+                users. Documentation is written for the next person who needs to
+                understand the work. Across all of these, there is always
+                someone on the other side.
+              </p>
+              <p class="main-text">
+                As a writer, I started thinking more seriously about the reader
+                when I realised I wanted people to actually read my books.
+                Before that, writing was mostly about the story I wanted to
+                tell. It was personal and creative, and in many ways, it still
+                is. I do write for myself first. However, once I wanted other
+                people to read and connect with my work, I had to think beyond
+                what made sense in my own head. I had to consider whether the
+                story was clear, whether the characters' choices made sense, and
+                whether the reader could follow the emotional journey.
+              </p>
+              <p class="main-text">
+                When I write, I want readers to feel invested, entertained,
+                understood, shocked, comforted, and hooked. To make that happen,
+                the story needs enough clarity and structure for them to stay
+                with it. I try to keep my stories simple enough to follow, but
+                not so simple that they become boring. This means thinking about
+                pacing, character motivation, chapter structure, and emotional
+                logic. Sometimes an idea makes sense in my head, but when I try
+                to put it into writing, I realise it does not make sense on the
+                page. When that happens, I have to slow down and think more
+                carefully about what I am trying to communicate.
+              </p>
+              <p class="main-text">
+                This connects directly to web development. In the first year of
+                my degree, I began thinking about users before I even started
+                coding. In web development, we had to begin with rough
+                wireframes on paper, then create digital versions using tools
+                such as Figma before moving into development. This process
+                showed me that a website is not only about how it looks. It also
+                needs to make sense to the person using it. A site can look
+                good, but if the layout is confusing, the navigation is unclear,
+                the text is too small, the contrast is poor, or the forms do not
+                work properly, then the user experience suffers.
+              </p>
+              <p class="main-text">
+                UX/UI concepts helped me understand design from the user's
+                perspective. In one assignment, I had to take my design to real
+                people and get them to review how easy it was to use. That made
+                the idea of the user more practical. It was not just theory. It
+                was about watching how someone else interacted with something I
+                had created and learning from their response. This is similar to
+                writing, because both involve stepping outside of my own
+                perspective and asking whether the work makes sense to someone
+                else.
+              </p>
+              <p class="main-text">
+                My author website and poster project also connect to this idea.
+                The poster is designed to introduce me as a local romance author
+                and give people a clear action: scan the QR code to browse
+                books, buy on Amazon, or request signed copies. The website
+                behind that QR code needs to be simple and direct because users
+                are arriving from a poster, not from a long explanation. They
+                need to quickly understand who I am, what books are available,
+                where the buy links are, and how to request signed copies. In
+                that context, the design has to support the user’s journey. It
+                is not only about matching my visual style as an author; it also
+                has to help readers find what they came for.
+              </p>
+              <p class="main-text">
+                Documentation also fits into this idea of the person on the
+                other side. When I write documentation, I am not only writing it
+                for my tutor. I am also writing it for a future student, a
+                teammate, my future self, or anyone else who might need to
+                understand or recreate the work later. Good documentation
+                explains what was done, why it was done, and how the process
+                developed. It makes technical work easier to follow. I have had
+                to use hard-to-follow documentation before, and it makes
+                everything more confusing. That experience has shown me why
+                clear technical writing matters.
+              </p>
+              <p class="main-text">
+                Writing for readers and documenting for technical users are both
+                about making something understandable outside my own head. A
+                story needs to guide the reader through characters, events, and
+                emotions. Documentation needs to guide someone through a
+                process, decision, or technical outcome. In both cases, I have
+                to think about what the other person knows, what they need, and
+                where they might get lost.
+              </p>
+              <p class="main-text">
+                Overall, writing and computing have both taught me that creating
+                something is only part of the work. The other part is thinking
+                about the person who will experience it. Whether I am writing a
+                novel, designing a website, or documenting a project, I need to
+                consider clarity, structure, and the journey of the person on
+                the other side.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION: Revision, Debugging, and Learning to Fix What Does Not Work -->
+        <div class="accordion-item" id="sec-revision">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapse-revision"
+            >
+              Revision, Debugging, and Learning to Fix What Does Not Work
+            </button>
+          </h2>
+          <div
+            id="collapse-revision"
+            class="accordion-collapse collapse"
+            data-bs-parent="#reflectionAccordion"
+          >
+            <div class="accordion-body">
+              <p class="main-text">
+                Revision and debugging have taught me that fixing what does not
+                work is not failure. It is part of the process. Whether I am
+                editing a draft or debugging code, I am still doing the same
+                basic thing: looking closely at something I have created,
+                finding what is not working, and making it clearer, stronger, or
+                more functional.
+              </p>
+              <p class="main-text">
+                When I edit my writing, I usually notice typos first. I am
+                human, and my hand-eye coordination is not always the greatest,
+                so mistakes happen. After that, I pay attention to the flow of
+                the writing, especially sentence rhythm. Sentence rhythm is one
+                of the biggest changes between my drafts. A rough draft might
+                have the right idea, but the final version needs to sound
+                smoother and more purposeful. Editing helps me shape the writing
+                so that it reads the way I want it to.
+              </p>
+              <p class="main-text">
+                When I debug code, I usually start with console errors because
+                they are the easiest way to see where something has gone wrong.
+                Like writing, coding can also come down to small mistakes,
+                including typos, missing symbols, or something being written in
+                the wrong place. A tiny mistake can stop the whole thing from
+                working, which can be frustrating, but it also teaches me to
+                look carefully and methodically at what I have done.
+              </p>
+              <p class="main-text">
+                In that way, editing and debugging feel similar. Both involve
+                fixing errors, removing sections that do not work, and sometimes
+                starting again with a clearer idea of what needs to happen.
+                Realising that a scene is not working can be annoying. Having
+                code break without immediately knowing why can be frustrating.
+                However, both situations require patience rather than panic. The
+                work does not improve by pretending the problem is not there. It
+                improves when I slow down and deal with it properly.
+              </p>
+              <p class="main-text">
+                Writing has taught me to be honest with myself when something
+                does not work. Sometimes that means accepting that a scene needs
+                to change, even if I liked the idea of it. It can mean
+                consulting the characters, thinking about what they would
+                actually do, and checking whether the scene fits the story.
+                Coding has taught me a similar kind of honesty. If the code does
+                not work, then something needs to be tested, checked, or
+                rewritten. In both cases, the answer is not always to delete
+                everything, but to understand what the problem is.
+              </p>
+              <p class="main-text">
+                There have definitely been times where I have wanted to delete
+                whole scenes, chapters, projects, or pieces of code because they
+                annoyed me. Sometimes I have deleted scenes completely. However,
+                I have also learned that mistakes can still be useful. I often
+                start a new document or a new version instead of destroying the
+                original entirely, because old mistakes can be looked back on,
+                adjusted, or reused later. A strange scene might not belong in
+                the final project, but it could become a bonus scene, or it
+                might teach me something about the characters. Code that does
+                not work can still show me what not to do next time.
+              </p>
+              <p class="main-text">
+                My process for fixing a messy draft involves rereading, leaving
+                it alone when needed, rewriting, splitting chapters, changing
+                tense, fixing dialogue, and comparing it to the outline. My
+                process for fixing broken code is similar in the sense that I
+                have to test one part at a time. I use console logs, check
+                spelling, ask someone else to look at it, search the error, or
+                comment out sections to see where the issue is. Both processes
+                involve slowing down enough to find where the problem actually
+                begins.
+              </p>
+              <p class="main-text">
+                Patience is important in both writing and coding because neither
+                process is always quick. Both can feel like they are taking
+                forever to finish, and both involve a lot of manual typing,
+                checking, and reworking. Sometimes the best thing I can do is
+                sit with the problem, make a cup of tea, and keep going. That
+                patience helps me avoid treating frustration as a sign that I
+                should stop. Instead, it becomes something to work through.
+              </p>
+              <p class="main-text">
+                Testing also appears in both areas. In writing, testing can mean
+                rereading a scene, checking whether the emotional moment lands,
+                or reading the work on my Kindle app so I experience it more
+                like a reader. In coding, testing means running the code,
+                checking the layout, trying different inputs, using console
+                logs, and seeing whether each part behaves the way it should. In
+                both cases, testing helps me step outside the act of creating
+                and look at the work more critically.
+              </p>
+              <p class="main-text">
+                Overall, revision and debugging have made me more confident and
+                more tolerant of chaos. I still have moments where I want to
+                swear at my computer or get annoyed at a difficult section of
+                writing, but that is part of being human. Both writing and
+                coding have taught me that mistakes are not the end of the work.
+                They are part of how the work improves. Fixing what does not
+                work is not a sign that I have failed; it is one of the ways I
+                learn.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION: Creativity and Technical Thinking Are Not Opposites -->
+        <div class="accordion-item" id="sec-creativity">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapse-creativity"
+            >
+              Creativity and Technical Thinking Are Not Opposites
+            </button>
+          </h2>
+          <div
+            id="collapse-creativity"
+            class="accordion-collapse collapse"
+            data-bs-parent="#reflectionAccordion"
+          >
+            <div class="accordion-body">
+              <p class="main-text">
+                One of the most important things I have learned through writing
+                and computing is that creativity and technical thinking are not
+                opposites. Before studying computing, I already felt that the
+                two could overlap, but my studies have made that clearer.
+                Creativity is not only useful in artistic spaces, and technical
+                thinking is not only useful in computing. Both skills can
+                support each other, especially when the goal is to build
+                something that works, communicates clearly, and makes sense to
+                real people.
+              </p>
+              <p class="main-text">
+                Writing has helped me develop problem-solving skills in a
+                creative way. Planning a story means thinking about plot,
+                character motivation, cause and effect, pacing, and structure.
+                If a character's actions do not make sense, or if the plot is
+                not moving properly, I have to work out why. That process
+                involves problem-solving. I need to look at the story as a
+                whole, understand how each part connects, and decide what needs
+                to change so the final piece works for the reader.
+              </p>
+              <p class="main-text">
+                Computing has also given me opportunities to be creative,
+                especially in web development. Apart from writing, web
+                development is one of the areas where I feel my creativity comes
+                through the most. Building a website is technical, but it also
+                involves design choices, colour, layout, structure, and the
+                experience of the person using it. Creativity helps me think
+                about how something can look better, how it can be arranged more
+                clearly, and how the design can support the purpose of the
+                website. Even small details, such as comments in code or layout
+                choices, can make the process feel creative.
+              </p>
+              <p class="main-text">
+                Technical thinking has helped my writing as well. As an indie
+                author, I have to do more than write the story. I also have to
+                think about covers, formatting, publishing platforms, print
+                versions, e-books, and how the finished book will be presented
+                to readers. Through my computing degree, I have learned
+                technical skills that help with this process, especially when
+                working with Word and Google Docs to format books for both print
+                and e-book versions. This has shown me that technical skills can
+                support creative independence.
+              </p>
+              <p class="main-text">
+                My design eye comes from a mix of being creative, being a reader
+                and writer, and studying UX/UI concepts. These areas all
+                connect. As a reader, I notice how information is presented. As
+                a writer, I think about flow, clarity, and emotional impact.
+                Through UX/UI, I have learned to think about usability,
+                accessibility, and whether a design makes sense for the person
+                using it. Together, these skills help me create work that is not
+                only visually appealing, but also functional and understandable.
+              </p>
+              <p class="main-text">
+                Web development is one of the clearest examples of creativity
+                and technical thinking working together. Almost every web
+                development project I have done has required both. A website
+                needs code to function, but it also needs design to communicate.
+                It needs structure, but it also needs personality. It needs to
+                work properly, but it also needs to make sense to the user. This
+                has taught me that a good technical project is not only about
+                whether the code runs. It is also about whether the final result
+                is useful, accessible, and clear.
+              </p>
+              <p class="main-text">
+                This has also changed how I think about communication. Whether I
+                am writing a story, designing a website, or documenting a
+                project, I need to make my ideas clear. Creativity helps me find
+                ways to express ideas, while technical thinking helps me
+                organise and present those ideas in a structured way. In web
+                development, this means building something that is both
+                functional and visually effective. It also means being mindful
+                of accessibility, so that more people can use and understand
+                what has been created.
+              </p>
+              <p class="main-text">
+                Studying computing has given me more opportunities to use my
+                creativity in practical and professional ways. It has shown me
+                that creativity is not limited to writing books or making visual
+                designs. It can also appear in problem-solving, planning,
+                layout, documentation, formatting, and building technical
+                projects. At the same time, writing has helped me approach
+                technical work with an awareness of flow, audience, clarity, and
+                the experience of the person on the other side.
+              </p>
+              <p class="main-text">
+                Creative people can sometimes be underestimated in technical
+                fields, as if being creative makes someone less technical. I do
+                not think that is true. Creativity can make technical work
+                stronger because it helps with design, communication, and
+                problem-solving. The same is true the other way around.
+                Technical people can also be creative, because building systems,
+                solving problems, and finding better ways to make something work
+                all require imagination.
+              </p>
+              <p class="main-text">
+                Overall, creativity gives technical work meaning, and technical
+                thinking gives creativity structure. Writing and computing have
+                both shown me that good work needs more than one kind of
+                thinking. Creativity helps me imagine what something could be,
+                while technical thinking helps me understand how to build it,
+                organise it, and make it usable for someone else.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- SECTION: Closing, What This Has Taught Me So Far -->
+        <div class="accordion-item" id="sec-closing">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapse-closing"
+            >
+              Closing, What This Has Taught Me So Far
+            </button>
+          </h2>
+          <div
+            id="collapse-closing"
+            class="accordion-collapse collapse"
+            data-bs-parent="#reflectionAccordion"
+          >
+            <div class="accordion-body">
+              <p class="main-text">
+                Learning writing and computing side by side has taught me that I
+                am capable of more than I expected. When I first started writing
+                seriously, I knew I wanted to write, but I did not yet
+                understand how much structure, patience, planning, and revision
+                would be involved. Now, I am more confident in my writing and
+                more willing to take my time with the process instead of rushing
+                towards the finish. I still surprise myself with what I write.
+                Sometimes I will write a sentence and feel surprised that it
+                came from my own brain, which reminds me that creativity is
+                still something I am discovering as I go.
+              </p>
+              <p class="main-text">
+                I am also more comfortable calling myself a writer. Because I
+                write romance with adult themes, there was a time when I felt
+                more hesitant about letting people know what I wrote. Now, I am
+                more open about it. I am more willing to let my writing world
+                and my study world exist together, which is part of why I wanted
+                to write this reflection in the first place. Writing is not
+                separate from the rest of my life. It has shaped how I think,
+                how I organise ideas, and how I communicate.
+              </p>
+              <p class="main-text">
+                Computing has also changed how I see myself. At the time of
+                writing this, I have not finished my degree, so I know there is
+                still more to learn. However, I feel more confident than I did
+                when I started. Studying computing has shown me that technical
+                work is good for my brain. It challenges me, but it also gives
+                me structure and a way to solve problems step by step. I am
+                proud of the skills I have learned so far, especially because
+                they have taken me further away from work that felt limiting and
+                towards something with more possibility.
+              </p>
+              <p class="main-text">
+                Both writing and computing have taught me patience. A book
+                cannot be rushed if I want it to work properly, and neither can
+                a technical project. Both require planning, testing, fixing, and
+                learning from mistakes. They have also taught me that it is okay
+                to let other people into the process. In writing, that can mean
+                talking through plot ideas instead of keeping everything in my
+                own head. In computing, it can mean asking for help, getting
+                feedback, or letting someone else look at a problem when I have
+                been staring at it for too long.
+              </p>
+              <p class="main-text">
+                One of the biggest things I have learned is that I can do both.
+                I can be a writer and a computing student. I can be creative and
+                technical. I can publish books, build websites, learn
+                programming, write documentation, and keep developing the skills
+                I need for the future. These two paths started separately, but
+                they have become connected in a way that feels important to me.
+                Writing gives me creativity and communication, while computing
+                gives me structure, logic, and technical confidence.
+              </p>
+              <p class="main-text">
+                I am proud that I have written and published books. I am also
+                proud of the computing skills I have built so far. Both journeys
+                have shaped how I think, how I solve problems, and how I
+                approach work that feels difficult. They have taught me to keep
+                going, to keep learning, and to trust that progress can come
+                from both creativity and structure.
+              </p>
+              <p class="main-text">
+                If I could speak to the version of myself who started with a
+                small Chromebook, Google Docs, and no real understanding of how
+                much structure mattered, I would tell her to keep going. I would
+                tell her to keep letting herself learn. I am still figuring it
+                out, but I am building something.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- ============================
+       FOOTER
+  ============================= -->
+    <footer class="container py-4 text-center text-muted border-top">
+      <p class="mb-1">&copy; 2026 Zoe Ann Proudfoot</p>
+      <!-- Author site -->
+       <a href="https://lzkitkoding-prog.github.io/author-site/" target="_blank" rel="noopener noreferrer">Author Site</a>
+      <!-- LinkedIn -->
+       <a href="https://www.linkedin.com/in/zoe-ann-proudfoot/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+       <!-- GitHub, the one I use ✨professionally✨ -->
+        <a href="https://github.com/lzkitkoding-prog" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </footer>
+
+    <!-- Bootstrap JS bundle (needed for accordion + navbar toggler) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
